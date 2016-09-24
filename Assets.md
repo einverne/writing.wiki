@@ -1,4 +1,4 @@
-assets 分支
+assets 分支 https://github.com/einverne/writing/tree/assets
 
 包含项目使用到的信息，包括3057行汉字信息，601行部件信息，以及40个部件信息。
 
