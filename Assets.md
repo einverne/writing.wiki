@@ -36,7 +36,7 @@ CREATE TABLE IF NOT EXISTS `zi_info` (
 
 ### 汉字 XML 字段信息解释
 
-稍后补上
+以“艾”字举例：
 
 
 ## 部件信息
