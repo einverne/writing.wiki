@@ -80,6 +80,16 @@ CREATE TABLE IF NOT EXISTS `zi_info` (
 		<structview struct="0/1/2~3/4~" structname=""/>
 	</item>
 
+在艾字的 XML 信息中，标注了艾字的笔画信息，在 `<outline>` 标签中为每一个笔画的点信息。每一笔：
+
+    <stroke name="横" newname="横" id="110007" code="01-D2BB-CDF5-CDF2" sample="一王万" id_old="110012" pic="110007">
+        <trunpoint x="82" y="122" status="0" smooth="0"/>
+        <trunpoint x="421" y="122" status="0" smooth="0"/>
+    </stroke>
+
+有名字属性，笔画编号，笔画 code，笔画字例，以及其他相关信息。在 trunpoint 标签中的为笔画的点信息，比如上面所显示的就为横笔画的首点和尾点信息。其中 status 表示当前点为拐点， smooth 表示该点在撇捺等斜笔画中。
+
+
 ## 部件信息
 
 部件信息保存在 `unit_info` 表中，该表包含601行部件信息，具体字段定义如下：
