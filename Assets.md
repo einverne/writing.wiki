@@ -38,6 +38,47 @@ CREATE TABLE IF NOT EXISTS `zi_info` (
 
 以“艾”字举例：
 
+	<item name="艾" stroke_seq_id="110007-110003-110003-110009-110014-" stroke_seq="横-竖-竖-撇-捺-" unit_seq_id="230057-220089-" unit_seq="草字头-交字底-" code="B0AC" pic="B0AC">
+		<outline>
+			<stroke name="横" newname="横" id="110007" code="01-D2BB-CDF5-CDF2" sample="一王万" id_old="110012" pic="110007">
+				<trunpoint x="82" y="122" status="0" smooth="0"/>
+				<trunpoint x="421" y="122" status="0" smooth="0"/>
+			</stroke>
+			<stroke name="竖" newname="竖" id="110003" code="01-C9CF-CFC2-D6D0" sample="上下中" id_old="110004-110018" pic="110003">
+				<trunpoint x="188" y="59" status="0" smooth="0"/>
+				<trunpoint x="188" y="179" status="0" smooth="0"/>
+			</stroke>
+			<stroke name="竖" newname="竖" id="110003" code="01-C9CF-CFC2-D6D0" sample="上下中" id_old="110004-110018" pic="110003">
+				<trunpoint x="299" y="59" status="0" smooth="0"/>
+				<trunpoint x="299" y="175" status="0" smooth="0"/>
+			</stroke>
+			<stroke name="撇" newname="撇" id="110009" code="01-CDF2-D5C9-BEAE" sample="万丈井" id_old="110014" pic="110009">
+				<trunpoint x="333" y="205" status="0" smooth="1"/>
+				<trunpoint x="307" y="259" status="0" smooth="1"/>
+				<trunpoint x="260" y="333" status="0" smooth="1"/>
+				<trunpoint x="190" y="388" status="0" smooth="1"/>
+				<trunpoint x="113" y="426" status="0" smooth="1"/>
+				<trunpoint x="66" y="441" status="0" smooth="1"/>
+				<trunpoint x="46" y="445" status="0" smooth="1"/>
+			</stroke>
+			<stroke name="捺" idtag="1" newname="捺" id="110014" code="01-D5C9-B8F6-C8CB" sample="丈个人" id_old="110026" pic="110014">
+				<trunpoint x="150" y="203" status="0" smooth="1"/>
+				<trunpoint x="176" y="262" status="0" smooth="1"/>
+				<trunpoint x="206" y="312" status="0" smooth="1"/>
+				<trunpoint x="272" y="378" status="0" smooth="1"/>
+				<trunpoint x="323" y="403" status="0" smooth="1"/>
+				<trunpoint x="385" y="428" status="0" smooth="1"/>
+				<trunpoint x="418" y="435" status="0" smooth="1"/>
+			</stroke>
+		</outline>
+		<view name="上下">
+			<sub1 num="3" name="横~1/竖~1/竖~1/" idtag="1" idx="0/3" autoname="p3_058"  partname="p345" id="230057" old_id="" code="C0CD-C4BC-B0A5" newname="草字头" sample="劳募哎" pic="230057" seq_ch="横-竖-竖-" seq="110007-110003-110003-"/>
+			<sub1 num="5" name="撇~1/捺~1/" idtag="2" idx="3/5" autoname="p2_097"  partname="n220" id="220089" old_id="" code="BDBB-B0A5-BDCA" newname="交字底" sample="交哎绞" pic="220089" seq_ch="撇-捺-" seq="110009-110014-"/>
+		</view>
+		<keyview num="1" rely="宽"/>
+		<tmpchecked>true</tmpchecked>
+		<structview struct="0/1/2~3/4~" structname=""/>
+	</item>
 
 ## 部件信息
 
@@ -92,4 +133,3 @@ CREATE TABLE IF NOT EXISTS `stroke_info` (
 - unit_include 包含该笔画的部件，部件id组成，使用“-”分割
 - xml 笔画的xml信息
 - bdnum 数字，包含该笔画的笔段数量，例如横折，有两个笔段
-
